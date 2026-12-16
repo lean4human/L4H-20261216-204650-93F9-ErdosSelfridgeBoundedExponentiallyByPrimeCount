@@ -9,5 +9,35 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-204650-93F9-ErdosSelfridgeBoundedExponentiallyByPrimeCount",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "5979695bd0aace5c0f9b03450bf52fd0779bde0e7107ac223a60db0e34506d37",
+      "source": {
+        "revision": "a066c110b4be930483fc29ffe81a5358b6e187fe",
+        "path": "README.md",
+        "sha256": "d42575493408816ca57553a84e5f6b2c686759a81d74dcd1651b28a59f01c104",
+        "authors": [
+          "E. F. Ecklund Jr.",
+          "Paul Erdős",
+          "J. L. Selfridge"
+        ],
+        "locator": "Printed p. 648 (PDF p. 2), equation (5) and the preceding expectation. The display gives no lower endpoint for the index.",
+        "prior_credit": "Conjecture posed by Ecklund, Erdős, and Selfridge (1974). Printed p. 648 (PDF p. 2), equation (5) and the preceding expectation. The display gives no lower endpoint for the index."
+      },
+      "reading": {
+        "en": {
+          "statement": "Is there a constant $C>0$ such that $g(k)<\\exp(C\\pi(k))$ for every integer $k\\ge 2$?",
+          "title": "Prime-counting exponential upper bound for the Erdős–Selfridge function",
+          "value": "The claim asks for one constant controlling how the number of excluded primes bounds the least admissible index."
+        },
+        "zh": {
+          "statement": "是否存在常数 $C>0$，使每个整数 $k\\ge 2$ 都满足 $g(k)<\\exp(C\\pi(k))$？",
+          "title": "Erdős–Selfridge 函数以素数计数为指数的上界",
+          "value": "这项猜想要求一个统一常数，用被排除的素数个数控制最小合格上标。"
+        }
+      }
+    }
+  }
 }
